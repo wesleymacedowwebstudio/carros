@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.navBar {
+  background-color: #333;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.navBar h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+.navBar h3 {
+  margin: 10px 0 0;
+  font-weight: lighter;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.car {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.car:hover {
+  transform: scale(1.05);
+}
+
+.car img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.car p {
+  font-size: 1.2em;
+  color: #333;
+}
+
+.car a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.car a:hover {
+  background-color: #555;
+}
+
+footer {
+  margin-top: 40px;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer p {
+  margin: 0;
+}
